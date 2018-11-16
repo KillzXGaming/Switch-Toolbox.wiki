@@ -14,5 +14,6 @@ Open the toolbox. File - Open and select the .szs in ObjectData you'd like to re
 
 ![](https://i.imgur.com/cKG8JQu.png)
 
-In the object tree you will have many options. Models will store the model. Embedded files will store texture (BNTX) files. 
+In the object tree you may have many options. Models will store the model. Embedded files will store texture (BNTX) files. I will go in depth with each section on each page. 
 
+![](https://i.imgur.com/TvxsmDB.png)

@@ -5,6 +5,14 @@ Import the model or make whatever you want to import. For this i will do a simpl
 
 For scaling I compared it to Mario's body model for Mario Odyssey. In terms of size this is a cube x 50 in scale (2.698 meters in height). Other games may vary however so i do suggest importing a bfres from either [this](https://github.com/KillzXGaming/io_scene_bfres) blender script or [3DS Max script](https://www.vg-resource.com/thread-29836.html) from RTB.
 
+Now materials. For these if you are making a new model, make sure it has a material! 
+
+![](https://i.imgur.com/fuGC5FY.png)
+
+And goto the textures tab and add in a texture! For this i'm only going to use one texture map (diffuse)
+
+![](https://i.imgur.com/UJr6Ybx.jpg)
+
 Now export your model. I suggest .dae format as it supports the most features.
 
 

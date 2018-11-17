@@ -28,3 +28,5 @@ For your texture you need to save it as .DDS. More on that on the textures page.
 ![](https://i.imgur.com/B3M2U5z.png)
 
 All you have to do now is right click your .szs in the objectlist and save it. You have successfully imported a model! More information on materials will be on the next page. 
+
+[Next Page](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Material-Editing)

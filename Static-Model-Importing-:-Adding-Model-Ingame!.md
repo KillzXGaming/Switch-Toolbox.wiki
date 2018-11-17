@@ -30,4 +30,5 @@ For your texture you need to save it as .DDS. More on that on the textures page.
 All you have to do now is right click your .szs in the objectlist and save it. You have successfully imported a model! 
 
 [Here for placing in game](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Making-a-SMO-Level-With-Odyssey-Editor)
+
 [Here for materials](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Material-Editing)

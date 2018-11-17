@@ -1,6 +1,6 @@
 So now we have our szs and a good idea of the map you want to replace, we need to export some materials. (editing manually will give issues from shaders). Now you can open models and under materials folder, export from any map you'd like.
 
-For choosing the right one can come down to trial and error. Sometimes some will have wrong colors or even crash. For this tutorial i will be using this. I will try to make a full list of presets for easy use soon!
+For choosing the right one can come down to trial and error. Sometimes some will have wrong colors or even crash. For this tutorial i will be using the original ExCubeColor mat. I will try to make a full list of presets for easy use soon!
 
 Now you want to clear any textures you don't want. You can goto embedded files - textures and right click and "Clear"
 

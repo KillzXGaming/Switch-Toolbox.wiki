@@ -30,4 +30,4 @@ In the object tree you may have many options. Models will store the model. Embed
 
 ![](https://i.imgur.com/TvxsmDB.png)
 
-[Next Pagr](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Static-Model-Importing-:-Adding-Model-Ingame!)
+[Next Page](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Static-Model-Importing-:-Adding-Model-Ingame!)

@@ -6,7 +6,7 @@ Now you want to clear any textures you don't want. You can goto embedded files -
 
 ![](https://i.imgur.com/v34aLue.png)
 
-Now for importing our model. Goto the models folder and right click it and "Replace"
+Now for importing our model. Goto the models folder and right click it and "Replace Model"
 
 ![](https://i.imgur.com/gUWW3I9.png)
 

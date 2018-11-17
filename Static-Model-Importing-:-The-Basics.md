@@ -13,9 +13,13 @@ And goto the textures tab and add in a texture! For this i'm only going to use o
 
 ![](https://i.imgur.com/UJr6Ybx.jpg)
 
+Lastly i want to show vertex colors. This is the technique used for shading in SMO. You can paint in blender many details or just normal colors. 3DS Max also has a vertex color modifer if you want to use that. 
+
+![](https://i.imgur.com/pIVJRTV.png)
+
+More advanced usage will be gone over in another page. This is the basics after all. 
+
 Now export your model. I suggest .dae format as it supports the most features.
-
-
 This tutorial will lean towards SMO but it's the same process.
 
 Open the toolbox. File - Open and select the .szs in ObjectData you'd like to replace. In this case, for SMO, you will need to choose very carefully as some maps cannot be replaced. Currently `SkyWorldCloudBonusExStep000 .szs` works pretty well for a custom map. In the file if you click the .bfres it should appear. (Note it may not show on old Open GL versions, you can however still edit just fine)

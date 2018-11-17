@@ -27,6 +27,7 @@ For your texture you need to save it as .DDS. More on that on the textures page.
 (Note these colors over the plane are vertex colors)!
 ![](https://i.imgur.com/B3M2U5z.png)
 
-All you have to do now is right click your .szs in the objectlist and save it. You have successfully imported a model! More information on materials will be on the next page. 
+All you have to do now is right click your .szs in the objectlist and save it. You have successfully imported a model! 
 
-[Next Page](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Material-Editing)
+[Here for placing in game](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Making-a-SMO-Level-With-Odyssey-Editor)
+[Here for materials](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Material-Editing)

@@ -22,7 +22,7 @@ So we got our model. What about textures?
 
 Well the tool will automatically apply textures set from your 3D program to map to your model. All you need is to import them. Goto embedded files - textures and right click it, then "Import Texture"
 
-For your texture you need to save it as .DDS. More on that on the textures page. Select it and it should import and show correctly in the program. 
+For your texture you can import as png, jpg, tga,dds, etc. For importing cubemaps those must be in DDS format with proper 6 faces. Photoshop has ways to export these from layers to DDS. Select it and it should import and show correctly in the program. 
 
 (Note these colors over the plane are vertex colors)!
 ![](https://i.imgur.com/B3M2U5z.png)

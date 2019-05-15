@@ -1,6 +1,6 @@
 Welcome to the Switch-Toolbox wiki!
 
-## Table of Contents
+## Tutorial Table of Contents
 ### BFRES
  - Model Editing
  - Texture Editing

@@ -1,6 +1,6 @@
-Welcome to the Switch-Toolbox wiki!
+Welcome to the Switch-Toolbox wiki! Here you can learn how to use this tool and create mods. This will include how specific file formats work, along with processes for creating other things like maps using the tool. 
 
-## Tutorial Table of Contents
+## Table of Contents
 ### BFRES
  - Model Editing
  - Skeleton/Bone Editing

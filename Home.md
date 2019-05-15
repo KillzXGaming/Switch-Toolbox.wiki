@@ -3,6 +3,8 @@ Welcome to the Switch-Toolbox wiki!
 ## Tutorial Table of Contents
 ### BFRES
  - Model Editing
+ - Skeleton/Bone Editing
+ - Material Editing
  - Texture Editing
  - Animation Editing
 ### KCL (collision)

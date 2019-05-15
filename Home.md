@@ -1,5 +1,24 @@
 Welcome to the Switch-Toolbox wiki!
 
-Here we have many tutorials!
+## Table of Contents
+### BFRES
+ - Model Editing
+ - Texture Editing
+ - Animation Editing
+### KCL (collision)
+ - Collision Editing
+### BYAML
+ - Editing Data
+### AAMP
+ - Editing Data
 
-For importing static models (maps, objects, etc) [go here!](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Static-Model-Importing-:-The-Basics)
+## Game Specific Tutorials
+### Custom Mario Odyssey Kingdoms
+ - Creating your kingdom
+ - Importing the model
+ - Parameter editing
+ - Adding new actors
+ - Loading in game
+ - Finalizing
+ 
+

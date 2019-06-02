@@ -24,5 +24,8 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Adding new actors
  - Loading in game
  - Finalizing
+
+### Mario Kart Karts
+ - Preparing and importing
  
 

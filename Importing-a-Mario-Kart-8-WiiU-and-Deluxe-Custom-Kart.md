@@ -57,3 +57,10 @@ Now select the polygons you want your emblem to be on while in edit mode.
 Press U and unwrap. Move with G, rotate with R, and scale with S so it is in the right place. If it repeats in the edges that is fine, that will not show in game! 
 
 ![](https://i.imgur.com/eepYpjv.png)
+
+
+## Importing in game
+
+Now save your progress. I suggest saving as a .blend (blender) or .max (max) or whatever to keep the whole scene saved incase you need to go back. Export your model as either .DAE or .FBX. 
+
+

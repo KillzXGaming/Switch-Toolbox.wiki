@@ -12,7 +12,7 @@ Press the tab key to go into edit mode, and press U and Smart UV project.
 
 Then set the Island Margin to 0.05. You can make it larger if necessary but smaller can give a larger area for the islands.
 
-![](https://i.imgur.com/sbZwwHg.png)
+![](https://i.imgur.com/mSsjxq9.png)
 
 This is to give our UVs some space for the baking process. You may need to experiment with unwrapping more later depending on your model. 
 

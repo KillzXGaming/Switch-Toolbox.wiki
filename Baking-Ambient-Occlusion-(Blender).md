@@ -56,4 +56,6 @@ So that concludes our baking guide for blender. Feel free to use this on drivers
 
 For setting up in game, after the model is imported, make sure to goto the materials under model, and go to the param tab. Then edit the highlighted params to be 1, 1, 0, 0. These shift the UVs for the bake maps, and must be kept 1,1,0,0 as we don't need these.
 
+If the bfres doesn't have these parameters, that is fine, it does not require editing. 
+
 ![](https://i.imgur.com/y6G9afc.png)

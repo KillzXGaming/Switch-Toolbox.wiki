@@ -94,8 +94,10 @@ So we will be using this feature. This icon when pressed can open the texture in
 
 ![](https://i.imgur.com/6XnUB9e.png)
 
+![](https://i.imgur.com/i4Fddxc.png)
+
 So your kart may have black spots. This is because of the bake map.
-T
+
 ![](https://i.imgur.com/VGJEDAF.png)
 
 All you need to do is go to the bake texture and replace it with the one made in blender. If you did not make one, you can Edit - Fill Color and use a white color.

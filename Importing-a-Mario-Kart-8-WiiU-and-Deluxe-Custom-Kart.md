@@ -101,7 +101,7 @@ All you need to do is go to the bake texture and replace it with the one made in
 
 I have however made my own bake map so i applied it.
 
-**Tip you can switch shading modes to preview separate texture shading. Do this if you can't find the cause of weird rendering! **
+** Tip you can switch shading modes to preview separate texture shading. Do this if you can't find the cause of weird rendering! **
 
 ![](https://i.imgur.com/GQTrnsL.png)
 

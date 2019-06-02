@@ -36,6 +36,24 @@ You can optionally bake some ambient shading from like i did.
 
 ![](https://i.imgur.com/MxNmgHB.png)
 
-## Adding Emblem (Required)
+## Adding Emblem
 
+Go here and add our third UV map. This is where the emblem is displayed.
 
+![](https://i.imgur.com/AcyYKBD.png)
+
+Then you can optionally add an emblem texture in the UV editor for a reference.
+
+![](https://i.imgur.com/kBqyn5X.png)
+
+Now press tab to go into edit mode. Then press U - Project From View. In the UV editor press S to scale, and make it small and in the corner. 
+
+![](https://i.imgur.com/9U5qiOW.png)
+
+Now select the polygons you want your emblem to be on while in edit mode.
+
+![](https://i.imgur.com/RC7XG3A.png)
+
+Press U and unwrap. Move with G, rotate with R, and scale with S so it is in the right place. If it repeats in the edges that is fine, that will not show in game! 
+
+![](https://i.imgur.com/eepYpjv.png)

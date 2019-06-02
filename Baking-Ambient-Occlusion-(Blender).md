@@ -34,7 +34,7 @@ Now go to the camera tab.
 
 ![](https://i.imgur.com/GaseJKs.png)
 
-Here we will bake our ambient occlusion map. Check "Normalized" option, and then press the bake button. Then change the shading to texture view to preview our results. 
+Here we will bake our ambient occlusion map. You may have to adjust the "Margin" option to be smaller, like around 2 - 3 depending on the texture size. Check "Normalized" option, and then press the bake button. Then change the shading to texture view to preview our results. 
 
 ![](https://i.imgur.com/Ft21axc.png)
 

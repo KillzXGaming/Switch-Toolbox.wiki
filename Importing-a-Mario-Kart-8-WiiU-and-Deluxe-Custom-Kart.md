@@ -63,6 +63,9 @@ Press U and unwrap. Move with G, rotate with R, and scale with S so it is in the
 
 Now save your progress. I suggest saving as a .blend (blender) or .max (max) or whatever to keep the whole scene saved incase you need to go back. Remove any uneeded models like the original ones used for reference. Export your model as either .DAE or .FBX. 
 
+For blender using FBX make sure to use unit scale mode!
+![](https://i.imgur.com/YbfJKSl.png)
+
 Open the model you want to replace in Switch Toolbox, right click and replace.
 
 ![](https://i.imgur.com/huUJGKh.png)

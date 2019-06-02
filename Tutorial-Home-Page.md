@@ -26,6 +26,5 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Finalizing
 
 ### Mario Kart Karts
- - Preparing and importing
- 
+ [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
 

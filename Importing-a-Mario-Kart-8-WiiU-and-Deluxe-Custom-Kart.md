@@ -112,5 +112,6 @@ Now final progress!
 
 ![](https://i.imgur.com/G5gRt3j.png)
 
-To save your progress you can either right click the file and save, or File - Save As. Another option is to CTRL + S which automatically saves the changes to the file that is currently open. 
- 
+To save your progress you can either right click the file and save, or File - Save As. Another option is to CTRL + S which automatically saves the changes to the file that is currently open.
+
+![](https://i.imgur.com/4wqo6EL.png)

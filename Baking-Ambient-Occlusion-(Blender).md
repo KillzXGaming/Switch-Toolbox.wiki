@@ -53,4 +53,6 @@ Now save your texture!
 ![](https://i.imgur.com/7YcaYiW.png)
 
 So that concludes our baking guide for blender. Feel free to use this on drivers, karts, and maps alike to greatly improve the look. 
-For setting up in game, you can use this guide here. 
+For setting up in game, after the model is imported, make sure to goto the materials under model, and go to the param tab. Then edit the highlighted params to be 1, 1, 0, 0. These shift the UVs for the bake maps, and must be kept 1,1,0,0 as we don't need these.
+
+![](https://i.imgur.com/y6G9afc.png)

@@ -105,5 +105,9 @@ I have however made my own bake map so i applied it.
 
 ![](https://i.imgur.com/GQTrnsL.png)
 
+Now final progress!
+
+![](https://i.imgur.com/G5gRt3j.png)
+
 To save your progress you can either right click the file and save, or File - Save As. Another option is to CTRL + S which automatically saves the changes to the file that is currently open. 
  

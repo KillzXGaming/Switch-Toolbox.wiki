@@ -92,3 +92,5 @@ So we will be using this feature. This icon when pressed can open the texture in
 ![](https://i.imgur.com/6XnUB9e.png)
 
 
+To save your progress you can either right click the file and save, or File - Save As. Another option is to CTRL + S which automatically saves the changes to the file that is currently open. 
+ 

@@ -48,5 +48,9 @@ Go ahead and try again with 30 samples. This may take a few minutes to bake, but
 
 ![](https://i.imgur.com/6J3qXI3.png) 
 
+Now save your texture!
+
+![](https://i.imgur.com/7YcaYiW.png)
+
 So that concludes our baking guide for blender. Feel free to use this on drivers, karts, and maps alike to greatly improve the look. 
 For setting up in game, you can use this guide here. 

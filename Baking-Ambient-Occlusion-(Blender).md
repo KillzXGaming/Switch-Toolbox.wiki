@@ -10,7 +10,7 @@ Press the tab key to go into edit mode, and press U and Smart UV project.
 
 ![](https://i.imgur.com/E7XyLjT.png)
 
-Then set the Island Margin to 0.6
+Then set the Island Margin to 0.05. You can make it larger if necessary but smaller can give a larger area for the islands.
 
 ![](https://i.imgur.com/sbZwwHg.png)
 
@@ -25,6 +25,10 @@ So now we can see our UVs. We want to now add a texture to bake on.
 ![](https://i.imgur.com/2ipXetf.png)
 
 For the settings window, the width and height can be important as a higher size can give better quality but be slower at baking. For now we will keep it this size. We can resize it to be smaller later if we need to for in game.
+
+Before we begin baking, make sure to hide any models you don't want as i have done here (one we want to show is in blue)
+
+![](https://i.imgur.com/pOkaKs5.png)
 
 Now go to the camera tab.
 

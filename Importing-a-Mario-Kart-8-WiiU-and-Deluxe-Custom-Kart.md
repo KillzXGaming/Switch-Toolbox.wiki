@@ -82,8 +82,10 @@ So we have our model imported. Now what? Well last thing to do is add textures. 
 ![](https://i.imgur.com/5NzY0Lo.png)
 
 Alternatively. The fastest way and most simple way is to edit in default program feature.
-Tip you can press the "3D" icon on the top to hide the viewport to show the texture in full display. E
-View- Display Vertical can toggle orientation.
+
+**Tip you can press the "3D" icon on the top to hide the viewport to show the texture in full display.**
+
+**View - Display Vertical can toggle orientation.**
 
 So we will be using this feature. This icon when pressed can open the texture in another program, and save back with the given settings. When the image is saved, you can apply them back once notified by the tool to do so.
 

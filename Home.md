@@ -25,6 +25,6 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Loading in game
  - Finalizing
 
-### Mario Kart Karts
+### Mario Kart 8
  [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
 

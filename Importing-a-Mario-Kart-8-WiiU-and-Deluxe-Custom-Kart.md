@@ -34,7 +34,7 @@ Once your kart is aligned with the original kart (keeping the wheel positions in
 
 You can optionally bake some ambient shading from like i did. 
 
-[Tutorial for bake map](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
+[Tutorial for bake map](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Baking-Ambient-Occlusion-(Blender))
 
 ![](https://i.imgur.com/MxNmgHB.png)
 

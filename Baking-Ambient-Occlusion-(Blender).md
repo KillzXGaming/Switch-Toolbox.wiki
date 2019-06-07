@@ -34,6 +34,8 @@ Now go to the camera tab.
 
 ![](https://i.imgur.com/GaseJKs.png)
 
+We are almost ready to bake. Before we do this, save your scene (File - Save As) as a .blend. If your model is very big, like for a map, resize it so is a bit smaller. Larger models can take longer, and may give off less shading than desired. You may need to experiment with the size after baking if necessary.
+
 Here we will bake our ambient occlusion map. You may have to adjust the "Margin" option to be smaller, like around 2 - 3 depending on the texture size. Check "Normalized" option, and then press the bake button. Then change the shading to texture view to preview our results. 
 
 ![](https://i.imgur.com/Ft21axc.png)

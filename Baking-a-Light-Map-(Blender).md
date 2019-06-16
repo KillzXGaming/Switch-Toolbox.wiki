@@ -1,4 +1,4 @@
-A light map can give off lighting similar to my wario coliseum track. These are used in Splatoon and Mario Kart 8, and many more. 
+A light map can give off lighting similar to my Wario Colosseum track. These are used in Splatoon and Mario Kart 8, and many more. 
 
 ![](https://files.gamebanana.com/img/ss/wips/5cb6698aaa7c6.jpg)
 

@@ -13,6 +13,8 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Collision Editing
 ### BYAML
  - Editing Data
+### BFFNT
+ - Editing Images
 ### AAMP
  - Editing Data
 

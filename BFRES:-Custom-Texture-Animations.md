@@ -115,9 +115,11 @@ MaterialAnimConfigs:
 ```
 
 Once done, simply right click your animation and replace it with the yaml.
+
 ![](https://i.imgur.com/aB7jWdD.png)
 
 Or you can import as a new one
+
 ![](https://i.imgur.com/9fiHPeP.png)
 
 **Note for these to work in game, you must use a material that has texture animations used! Being able to use new animations may vary depending on the game, and the way they are loaded!**

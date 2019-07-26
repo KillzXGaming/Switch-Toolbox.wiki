@@ -8,7 +8,10 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Skeleton/Bone Editing
  - Material Editing
  - Texture Editing
- - Animation Editing
+ - Skeleton Animation Editing
+ - Shader Param Animation Editing
+
+[- Texture Animation Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES:-Custom-Texture-Animations)
 ### KCL (collision)
  - Collision Editing
 ### BYAML

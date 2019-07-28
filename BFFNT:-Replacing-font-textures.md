@@ -1,10 +1,10 @@
 Currently BFFNT supports Wii U and Switch. 3DS support for both bffnt, and bcfnt is not supported yet but will be at a later date. Only images can be edited, however that should be enough unless you need custom glyphics, which is currently unsupported at this time. 
 
-Open your BFFNT file.
+Open your BFFNT file. You can adjust the image being displayed in that dropdown list. 
 
 ![](https://i.imgur.com/KV5rR14.png)
 
-You can adjust the image being displayed in that dropdown list. The options on the left and right side you can ignore, as they are unnecessary for editing atm.
+The options on the left and right side you can ignore, as they are unnecessary for editing atm.
 
 Right click on the texture you want to edit, and hit "Export". 
 

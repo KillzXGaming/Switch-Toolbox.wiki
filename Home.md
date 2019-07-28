@@ -20,6 +20,8 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
  - Editing Images
 ### AAMP
  - Editing Data
+### BFFNT
+  - [Editing Textures](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFFNT:-Replacing-font-textures)
 
 ## Game Specific Tutorials
 ### Custom Mario Odyssey Kingdoms

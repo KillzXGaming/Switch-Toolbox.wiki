@@ -2,7 +2,7 @@ Currently BFFNT supports Wii U and Switch. 3DS support for both bffnt, and bcfnt
 
 Open your BFFNT file.
 
-![](https://i.imgur.com/OMc1JwK.png)
+![](https://i.imgur.com/KV5rR14.png)
 
 You can adjust the image being displayed in that dropdown list. The options on the left and right side you can ignore, as they are unnecessary for editing atm.
 

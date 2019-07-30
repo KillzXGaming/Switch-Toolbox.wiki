@@ -3,6 +3,8 @@ Welcome to the Switch-Toolbox wiki! Here you can learn how to use this tool and 
 NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
 ## Table of Contents
+### Development
+[ - Adding New File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Adding-New-File-Formats)
 ### BFRES
  - Model Editing
  - Skeleton/Bone Editing

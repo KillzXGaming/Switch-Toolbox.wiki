@@ -4,9 +4,12 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
 ## Table of Contents
 ### Development
-Development : Custom Texture File Format
+Development : 
+
 [ - Adding New File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Adding-New-File-Formats)
+
 [ - Custom Texture File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Custom-Texture-FIle-Format)
+
 [ - Custom Model File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Dvelopment-:-Custom-Model-File-Format-(Rendering))
 
 ### BFRES

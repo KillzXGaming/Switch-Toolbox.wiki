@@ -103,14 +103,17 @@ namespace FirstPlugin
                 {
                     return new TEX_FORMAT[]
                     {
-                    TEX_FORMAT.R8G8B8A8_UNORM,
-                    TEX_FORMAT.R8G8_UNORM,
-                    TEX_FORMAT.B5G5R5A1_UNORM,
-                    TEX_FORMAT.B4G4R4A4_UNORM,
-                    TEX_FORMAT.LA8,
+                    TEX_FORMAT.C14X2,
+                    TEX_FORMAT.C4,
+                    TEX_FORMAT.C8,
+                    TEX_FORMAT.CMPR,
+                    TEX_FORMAT.I4,
                     TEX_FORMAT.L8,
-                    TEX_FORMAT.LA4,
-                    TEX_FORMAT.A4,
+                    TEX_FORMAT.IA4,
+                    TEX_FORMAT.IA8,
+                    TEX_FORMAT.R5G5B5_UNORM,
+                    TEX_FORMAT.R5G5B5A3_UNORM,
+                    TEX_FORMAT.R32G32B32A32_FLOAT,
                 };
                 }
             }

@@ -4,10 +4,6 @@ A template for a custom texture file
 
 using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.IO;
-using System.Threading.Tasks;
-using Toolbox;
 using System.Windows.Forms;
 using Toolbox.Library;
 using Toolbox.Library.Forms;

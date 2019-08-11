@@ -10,6 +10,6 @@ To fix this, go to your list of meshes and right click on one. Go to the Normals
 Select all your meshes you want to smooth together
 ![](https://i.imgur.com/tuNAZdL.png)
 
-And now your model is smooth!
+Then click Ok. Now your model is smooth!
 
 ![](https://i.imgur.com/xEYfYcC.png)

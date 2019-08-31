@@ -25,8 +25,6 @@ Development :
  - Collision Editing
 ### BYAML
  - Editing Data
-### BFFNT
- - Editing Images
 ### AAMP
  - Editing Data
 ### BFFNT

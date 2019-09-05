@@ -2,6 +2,10 @@
 
 Currently this editor is quite new, however i have been hard at work trying to make it very stable. Currently Wii U and Switch layouts are supported and should save perfectly fine. Bclyt and brlyt are both planned and will open (but currently saving for those is not supported yet).
 
+Requirements:
+ * this tool.
+ * A PC with OpenGL. Older versions should work. 
+
 To start with, what can this do so far? 
 * Edit properties
 * Convert between versions and endianness

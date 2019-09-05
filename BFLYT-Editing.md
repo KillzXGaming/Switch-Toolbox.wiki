@@ -35,9 +35,11 @@ You can have it whatever you want, simply move the color picker around and slide
 
 ## Panel Editing:
 
-Panels is the base of every UI element. These make up rectangles, and can be moved around, rotated, and resized within the property window. Actual tools within the viewer is planned for editing real time quickly. Adjusting parent elements will affect it's children, like this rotating all the elements.
+Panels is the base of every UI element. These make up rectangles, and can be moved around, rotated, and resized within the property window. Adjusting parent elements will affect it's children, like this rotating all the elements.
 
 ![](https://i.imgur.com/gkplCHC.png)
+
+Note, actual tools within the viewer is planned for editing quickly. 
 
 ## Saving
 

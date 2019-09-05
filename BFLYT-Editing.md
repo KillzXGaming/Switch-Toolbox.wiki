@@ -44,6 +44,10 @@ Panels is the base of every UI element. These make up rectangles, and can be mov
 
 ![](https://i.imgur.com/gkplCHC.png)
 
+Tips:
+* Rotation is in degrees.
+* You can right click and hide a pane. Ctrl + H also will do the same.
+
 Note, actual tools within the viewer is planned for editing quickly. 
 
 ## Saving

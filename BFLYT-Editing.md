@@ -16,6 +16,7 @@ To start lets edit properties. Here we have a tree, and a property grid.
 
 What each section does
 * Quick Access: We have a quick access to easily access to multiple UI elements.
+* File Settings controls the version and other properties when saved.
 * Textures is a list of textures used by the layout.
 * Fonts is a list of font files used by the layout.
 * Materials is how the UI will be rendered. Picture boxes and window panels currently use these.

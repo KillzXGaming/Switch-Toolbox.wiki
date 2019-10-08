@@ -8,8 +8,11 @@ Requirements:
 
 To start with, what can this do so far? 
 * Edit properties
+* Move and transform panes.
+* Remove existing panes.
+* Preview animations.
 * Convert between versions and endianness
-* Preview layouts. Can preview with textures however keep in mind, material rendering is very wip.
+* Preview layouts. Can preview with textures and materials, however texture combiners are not finished so not everything will be perfectly accurate yet.
 
 To start lets edit properties. Here we have a tree, and a property grid. 
 ![](https://i.imgur.com/PFLFPpN.png)

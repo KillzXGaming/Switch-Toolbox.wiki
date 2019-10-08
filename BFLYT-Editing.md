@@ -57,6 +57,33 @@ Tips:
 * You can Ctrl + Z to undo.
 * You can Ctrl + R to redo.
 
+## Previewing
+
+If you want a clean preview, go to the Window option and choose game preview. This is a window with a clean view of the gui.
+
+![](https://i.imgur.com/qWcP20K.png)
+
+Alternatively you can hide them in editor too either specific panes or as the game preview.
+
+![](https://i.imgur.com/0kE7Po4.png)
+
+## Animations
+
+Hold on tight as editing isn't quite finished yet! But they can be previewed!
+
+![](https://cdn.discordapp.com/attachments/600834462963597365/626924819165872138/47.gif)
+
+These can be previewed aslong as you open your layout in a sarc/arc/lyarc. 
+
+Simply go to the animation hierarchy tab and select one.
+
+![](https://i.imgur.com/AkPY8ID.png)
+
+Then select the play button on the timeline below.
+
+Tips:
+* Hold down shift and you can select multiple animations. These will both play at the same time! Very useful if many are combined together or layered!
+
 ## Saving
 
 For saving, simply File - Save. This will apply the changes if the file was opened in an archive, or to the file itself. If you have opened it in a sarc file, you will want to close the editor and save the sarc file in the toolbox itself. This will be changed with a proper save export dialog soon.

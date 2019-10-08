@@ -46,7 +46,7 @@ Panels is the base of every UI element. These make up rectangles, and can be mov
 
 When selecting a pane, you will get a selection box which can move the edges around and resize it. Selecting the center of it will allow the mouse to move it around. 
 
-![](blob:https://imgur.com/09e941c9-0928-4520-9038-21c0f8d1db02)
+![](https://i.imgur.com/P1B25yz.gif)
 
 ![](https://i.imgur.com/vB6gSP2.gif)
 

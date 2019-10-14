@@ -109,6 +109,16 @@ The center area is called the content region, which is default selected.
 
 You can select which texture and other material setting based on the region that's selected.
 
+![](https://i.imgur.com/yEqq35C.png)
+
+Here I set a texture for all 4 corners. They can be set to specific ones too with the frames dropdown.
+
+![](https://i.imgur.com/0Mz26jV.png)
+
+Textures can also be flipped if necessary
+
+![](https://i.imgur.com/lxl7gS5.png)
+
 ## Previewing
 
 If you want a clean preview, go to the Window option and choose game preview. This is a window with a clean view of the gui.

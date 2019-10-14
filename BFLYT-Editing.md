@@ -7,12 +7,13 @@ Requirements:
  * A PC with OpenGL. Older versions should work. 
 
 Controls:
- * Mouse (Left Click) to select.
- * Mouse (Right Click) to open menus.
- * Hold Middle Mouse, or hold Shift + Mouse (Left Click) to pane camera.
- * Hold Mouse (Left  Click) to drag.
- * Ctrl + Z to undo
- * Ctrl + R to redo
+ * **Mouse (Left Click)** to select.
+ * **Mouse (Right Click)** to open menus.
+ * **Hold Middle Mouse, or hold Shift + Mouse (Left Click)** to pane camera.
+ * **Hold Mouse (Left  Click)** to drag.
+ * **Ctrl + Z** to undo
+ * **Ctrl + R** to redo
+ * **Del **to delete
 
 To start with, what can this do so far? 
 * Can create all major pane types. Part panes are not supported yet.

@@ -119,6 +119,20 @@ Textures can also be flipped if necessary
 
 ![](https://i.imgur.com/lxl7gS5.png)
 
+## Text Panes
+
+When creating a new one, you must select the font file you want, either by adding one or selecting an existing one if it has one.
+
+![](https://i.imgur.com/W3Av6Tu.png)
+
+These will not display the text unless the file is open in the toolbox.
+
+![](https://i.imgur.com/4KQkThe.png) 
+
+![](https://i.imgur.com/30yUJfy.png)
+
+Keep in mind text panes are very wip and rendering is not accurate. The text currently stretches by the pane (which is not right) and is not positioned properly. Colors also don't all display and shadows aren't shown. This will be fixed in a future update.
+
 ## Previewing
 
 If you want a clean preview, go to the Window option and choose game preview. This is a window with a clean view of the gui.

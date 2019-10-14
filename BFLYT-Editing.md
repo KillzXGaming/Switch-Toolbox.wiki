@@ -7,6 +7,7 @@ Requirements:
  * A PC with OpenGL. Older versions should work. 
 
 To start with, what can this do so far? 
+* Can create all major pane types. Part panes are not supported yet.
 * Edit properties
 * Move and transform panes.
 * Remove existing panes.

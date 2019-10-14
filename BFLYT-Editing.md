@@ -15,7 +15,8 @@ To start with, what can this do so far?
 * Preview layouts. Can preview with textures and materials, however texture combiners are not finished so not everything will be perfectly accurate yet.
 
 To start lets edit properties. Here we have a tree, and a property grid. 
-![](https://i.imgur.com/PFLFPpN.png)
+
+![](https://i.imgur.com/CgwgG1W.png)
 
 What each section does
 * Quick Access: We have a quick access to easily access to multiple UI elements.
@@ -30,13 +31,23 @@ Lets start with material editing.
 
 ## Material Editing:
 
-![](https://i.imgur.com/jMFdmJn.png)
+### Texture Map Editing:
+
+![](https://i.imgur.com/Ri1mCEE.png)
+
+Here we can add, edit, and remove textures. Here is the dialog for adding or editing one.
+
+![](https://i.imgur.com/YirBZLi.png)
+
+With this you can select any texture already in the layout, or add more. (Note for now you must have the layout open in an archive that has textures for this to save properly)
+
+### Color Editing:
 
 Materials have a black color, and a white color They basically blend these colors together, so white will influence the color received more, or black depending on the type. These should display fine within the editor.
 
 Select the color with the drop down arrow. This will open the color selector.
 
-![](https://i.imgur.com/S71Gg2Q.png)
+![](![](https://i.imgur.com/67EX0uF.png))
 
 The color is on the top. The alpha color is below. And both combined is at the bottom.
 You can have it whatever you want, simply move the color picker around and sliders.

@@ -13,7 +13,7 @@ Controls:
  * **Hold Mouse (Left  Click)** to drag.
  * **Ctrl + Z** to undo
  * **Ctrl + R** to redo
- * **Del **to delete
+ * **Del ** to delete
 
 To start with, what can this do so far? 
 * Can create all major pane types. Part panes are not supported yet.

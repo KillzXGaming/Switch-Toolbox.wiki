@@ -47,7 +47,7 @@ Materials have a black color, and a white color They basically blend these color
 
 Select the color with the drop down arrow. This will open the color selector.
 
-![](![](https://i.imgur.com/67EX0uF.png))
+![](https://i.imgur.com/67EX0uF.png)
 
 The color is on the top. The alpha color is below. And both combined is at the bottom.
 You can have it whatever you want, simply move the color picker around and sliders.

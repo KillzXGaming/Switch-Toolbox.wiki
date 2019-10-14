@@ -78,6 +78,12 @@ You can simply click on the pane with the mouse to select one. To select other p
 
 ![](https://i.imgur.com/2USPlxd.png)
 
+Dragging the mouse while left clicking will create a selection box for selecting multiple panes.
+
+![](https://i.imgur.com/yuqYj27.png)
+
+![](https://i.imgur.com/HWlV8p8.png)
+
 ## New Panes
 
 Right click and in the "Create Panes" menu you can create new panes.

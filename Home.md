@@ -15,7 +15,7 @@ Development :
 ### BFRES
  - Model Editing
  - Skeleton/Bone Editing
- - Material Editing
+ - [Material Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES:-Material-Editing)
  - Texture Editing
  - Skeleton Animation Editing
  - Shader Param Animation Editing

@@ -17,7 +17,7 @@ Then you right click the material you want to replace, and select the .bfmat you
 
 ![](https://i.imgur.com/nLu5FUX.png)
 
-*Note!*
+**Note!**
 
 If the game uses a single shader for each bfres (May either be in the same archive or embedded in bfres) 
 you must swap them if the material is from another bfres.
@@ -37,7 +37,7 @@ Shader parameters contain adjustable values which will change an effect on the m
 
 To edit these, you can double click an item and edit the value in the dialog.
 
-*Note*
+**Note**
 Parameters vary between games. Not all values will display in the editor.
 
 ## Texture Maps
@@ -57,7 +57,7 @@ To change one simply double click in the list or press "Edit". Then choose your 
 
 ![](https://i.imgur.com/KE9ykWY.png)
 
-*Note*
+**Note**
 Do NOT add or remove these. They are apart of shaders and will break in game if altered. 
 
 

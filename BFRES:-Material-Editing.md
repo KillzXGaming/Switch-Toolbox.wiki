@@ -22,6 +22,10 @@ Then you right click the material you want to replace, and select the .bfmat you
 If the game uses a single shader for each bfres (May either be in the same archive or embedded in bfres) 
 you must swap them if the material is from another bfres.
 
+Required for games:
+- Mario Kart 8
+- Splatoon 2
+- Mario Maker
 ![](https://i.imgur.com/H7v6tL8.png)
 
 ## Shader Parameters

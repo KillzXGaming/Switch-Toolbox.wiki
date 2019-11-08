@@ -26,6 +26,7 @@ Required for games:
 - Mario Kart 8
 - Splatoon 2
 - Mario Maker
+
 ![](https://i.imgur.com/H7v6tL8.png)
 
 ## Shader Parameters

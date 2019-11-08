@@ -40,3 +40,31 @@ To edit these, you can double click an item and edit the value in the dialog.
 *Note*
 Parameters vary between games. Not all values will display in the editor.
 
+## Texture Maps
+![](https://i.imgur.com/ZMbBPua.png)
+
+These determine what textures to display on the model.
+They may have multiple textures for multiple purposes.
+
+Types:
+ - Diffuse (Controls the main color of the material)
+ - Normal (Controls normal direction giving more detail with lighting)
+ - Specular (Controls specular amount. Black being lowest, white being highest)
+ - Emissive (Controls brightness amount. Black being lowest, white being highest)
+ - Shadow (Controls shadows)
+
+To change one simply double click in the list or press "Edit". Then choose your texture.
+
+![](https://i.imgur.com/KE9ykWY.png)
+
+*Note*
+Do NOT add or remove these. They are apart of shaders and will break in game if altered. 
+
+
+
+## Shader Options
+Do NOT edit these unless you know what you are doing. To be technical, these map the materials to the shader. Unless the game uses one giant shader for most of it's materials, it's usually not safe to edit these without invisible effects.
+
+![](https://i.imgur.com/k5pZuzF.png)
+
+This section enables and disables material effects. 

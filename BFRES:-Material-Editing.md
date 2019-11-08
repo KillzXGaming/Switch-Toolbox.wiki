@@ -1,7 +1,7 @@
 ## Material Icon Key
 Materials will use specific icons to determine the effect. 
 
-![](https://i.imgur.com/hHwkGXz.png)
+![](https://i.imgur.com/lYx8XKY.png)
 
 ## Swapping Materials
 

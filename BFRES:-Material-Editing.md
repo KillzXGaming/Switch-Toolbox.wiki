@@ -38,7 +38,7 @@ Shader parameters contain adjustable values which will change an effect on the m
 To edit these, you can double click an item and edit the value in the dialog.
 
 **Note**
-Parameters vary between games. Not all values will display in the editor.
+Parameters vary between games. Not all values will display in the 3D viewer.
 
 ## Texture Maps
 ![](https://i.imgur.com/ZMbBPua.png)

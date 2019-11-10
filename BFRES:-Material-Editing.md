@@ -63,7 +63,7 @@ Do NOT add or remove these. They are apart of shaders and will break in game if 
 
 
 ## Shader Options
-Do NOT edit these unless you know what you are doing. To be technical, these map the materials to the shader. Unless the game uses one giant shader for most of it's materials, it's usually not safe to edit these without invisible effects.
+Do NOT edit these unless you know what you are doing. To be technical, these map the materials to the shader. Unless the game uses one giant shader for most of it's materials, it's usually not safe to edit these without invisible effects or potential crashes.
 
 ![](https://i.imgur.com/k5pZuzF.png)
 

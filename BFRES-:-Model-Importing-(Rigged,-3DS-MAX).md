@@ -160,6 +160,7 @@ For bfres settings you can uncheck materials.
 ![](https://i.imgur.com/7JPpQ0D.png)
 
 I suggest going into the inject tab and checking "Keep Original Skin Count" aswell.
+Keep in mind this will only apply for models with the same mesh names which is why i recommend keeping it the same as original to help crashes.
 
 ![](https://i.imgur.com/F5VVDIw.png)
 

@@ -13,7 +13,7 @@ Development :
 [ - Custom Model File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Dvelopment-:-Custom-Model-File-Format-(Rendering))
 
 ### BFRES
- - Model Editing
+ - [Model Importing (Skinned, 3DS Max)](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#importing-to-bfres)
  - Skeleton/Bone Editing
  - [Material Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES:-Material-Editing)
  - Texture Editing

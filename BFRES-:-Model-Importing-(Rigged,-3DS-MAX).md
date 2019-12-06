@@ -161,3 +161,15 @@ If your model looks weird make sure to adjust the texture maps. For Mario Kart 8
 
 ![](https://i.imgur.com/q7oWbbI.png)
 
+Now swap the textures by right clicking and replacing them.
+
+![](https://i.imgur.com/L8TlZ2N.png)
+
+Optionally you can right click the "Textures" folder and "Replace All".
+This gives you an option to select a folder which swaps files that match the texture names.
+
+![](https://i.imgur.com/klRorjb.png)
+
+The settings you can keep the same. Replacing a texture will automatically set the original format being replaced but you can alter it if necessary.
+
+All you have to do now is File - Save. If it asks you to compress the file, select yes.

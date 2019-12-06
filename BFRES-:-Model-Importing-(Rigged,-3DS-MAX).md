@@ -6,6 +6,10 @@ if using 3DS Max, I suggest 2015 or higher. Older versions may work.
 
 ** This tutorial uses an example for MK8 however this applies to all games with bfres. Game specific explanations will be added below in separate pages like BOTW normal maps, bake maps, etc. **
 
+## Contents
+- [Exporting a reference model.](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#exporting-a-reference-model)
+- [Skinning the model](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#skinning)
+
 ## Exporting a reference model
 
 You first want to have a model you plan to swap over. This you will use to size up to and optionally use its boneset if you don't plan on a custom one.

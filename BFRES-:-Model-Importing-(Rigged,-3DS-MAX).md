@@ -8,7 +8,9 @@ if using 3DS Max, I suggest 2015 or higher. Older versions may work.
 
 ## Contents
 - [Exporting a reference model.](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#exporting-a-reference-model)
+- [Importing and preparing the model.](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#importing-and-preparing-the-model)
 - [Skinning the model](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#skinning)
+- [Importing as bfres](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX)#importing-to-bfres)
 
 ## Exporting a reference model
 

@@ -22,6 +22,8 @@ For the settings you don't need textures checked unless you want to see them in 
 
 This tutorial I will be using 3DS Max 2020, but i will include another one for blender soon.
 
+## Importing and preparing the model.
+
 First I imported the dae into the program with File - Import.
 
 ![](https://i.imgur.com/k0W4SjO.png)

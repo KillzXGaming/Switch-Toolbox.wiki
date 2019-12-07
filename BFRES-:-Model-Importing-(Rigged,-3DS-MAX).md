@@ -147,8 +147,6 @@ If you use DAE, you may have to adjust the scale in a text editor from 1 to 0.1 
 
 ![](https://i.imgur.com/oQtN6F9.png)
 
-![](https://i.imgur.com/wISOlh8.png)
-
 Make sure rotation is set to Z up.
 
 ![](https://i.imgur.com/NIR1tdB.png)

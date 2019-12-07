@@ -143,6 +143,10 @@ This tutorial is very detailed and recommend. (The animation used cannot be used
 
 Here I will export the model as .DAE. FBX is also supported.
 
+If you use DAE, you may have to adjust the scale in a text editor from 1 to 0.1 as shown here
+
+![](https://i.imgur.com/oQtN6F9.png)
+
 ![](https://i.imgur.com/wISOlh8.png)
 
 Make sure rotation is set to Z up.

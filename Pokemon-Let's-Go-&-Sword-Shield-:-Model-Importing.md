@@ -54,6 +54,7 @@ These settings are fine. You can check "Match Original Attributes" if you have t
 ![](https://i.imgur.com/dEJBwrI.png)
 
 Materials you can select under the dropdown. These can be later assigned after imported if needed.
+Adding new materials is not quite fully finished yet. An improved UI with adding materials, and shaders will be added soon.
 
 Select Ok and your model is imported!
 

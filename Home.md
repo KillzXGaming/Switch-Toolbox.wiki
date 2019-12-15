@@ -5,12 +5,12 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 ## Table of Contents
 
 ### Mario Kart 8
- [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
+- [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
 
 ### Pokemon Let's Go &  Sword/Shield 
- [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Texture-Edits)
+- [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Texture-Edits)
 
- [Model Importing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Model-Importing)
+- [Model Importing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Model-Importing)
 
 ### BFRES
  - [Model Importing (Skinned, 3DS Max)](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX))

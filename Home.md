@@ -3,14 +3,13 @@ Welcome to the Switch-Toolbox wiki! Here you can learn how to use this tool and 
 NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
 ## Table of Contents
-### Development
-Development : 
 
-[ - Adding New File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Adding-New-File-Formats)
+### Mario Kart 8
+ [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
 
-[ - Custom Texture File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Custom-Texture-FIle-Format)
-
-[ - Custom Model File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Dvelopment-:-Custom-Model-File-Format-(Rendering))
+### Pokemon Let's Go &  Sword/Shield 
+ [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Texture-Edits)
+ [Model Importing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Model-Importing)
 
 ### BFRES
  - [Model Importing (Skinned, 3DS Max)](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX))
@@ -41,6 +40,12 @@ Development :
  - Loading in game
  - Finalizing
 
-### Mario Kart 8
- [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)
+### Development
+Development : 
+
+[ - Adding New File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Adding-New-File-Formats)
+
+[ - Custom Texture File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Development-:-Custom-Texture-FIle-Format)
+
+[ - Custom Model File Formats](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Dvelopment-:-Custom-Model-File-Format-(Rendering))
 

@@ -9,6 +9,7 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
 ### Pokemon Let's Go &  Sword/Shield 
  [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Texture-Edits)
+
  [Model Importing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Pokemon-Let's-Go-&-Sword-Shield-:-Model-Importing)
 
 ### BFRES

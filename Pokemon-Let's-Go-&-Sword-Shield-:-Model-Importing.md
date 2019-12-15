@@ -40,6 +40,7 @@ Now you can do whatever you want. If you have a custom model you can put it over
 Once done File - Export and use a .fbx.
 
 Blender requires these settings.
+
 ![](https://i.imgur.com/Fy9MGFg.png)
 
 Now in the tool right click and replace your model.

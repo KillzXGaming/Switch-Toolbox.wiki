@@ -78,3 +78,7 @@ Then you can edit anything freely.
 Materials can also be separately exported/replaced as .json too.
 
 ![](https://i.imgur.com/yEzNoJy.png)
+
+![](https://i.imgur.com/QQVkEzC.png)
+
+Keep in mind the index for things like shaders and textures index the string list in gfbmdl and there are many parts unknown. Editing "Switches" may or may not work due to shaders.

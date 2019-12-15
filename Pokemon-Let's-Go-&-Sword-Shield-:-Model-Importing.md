@@ -65,3 +65,16 @@ To change the material after import you can select the mesh and change the dropd
 Now lastly save the file. You can use File - Save/Save As. Alternatively you can use the shortcut CTRL + S. 
 
 ![](https://i.imgur.com/LXu0t7T.png)
+
+## Advanced Edits
+If you want to edit more, the format is fully editable as a .json file. You can export the model as .json like you can with .dae.
+
+![](https://i.imgur.com/aYkJ9hA.png)
+
+![](https://i.imgur.com/bIRV9SI.png)
+
+Then you can edit anything freely.
+
+Materials can also be separately exported/replaced as .json too.
+
+![](https://i.imgur.com/yEzNoJy.png)

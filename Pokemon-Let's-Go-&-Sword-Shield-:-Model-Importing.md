@@ -4,6 +4,7 @@ This tutorial can be applied to:
  - Maps
  - Custom NPCs/trainers
  - Custom objects
+
 This should work on most models in the game.
 
 ## Requirements

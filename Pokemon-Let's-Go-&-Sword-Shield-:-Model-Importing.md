@@ -5,8 +5,8 @@ This tutorial can be applied to:
  - Custom NPCs/trainers
  - Custom objects
 
-Limitations
-- Bones should still be fairly similar to the original if you want to animate it properly. Custom animations are currently not possible afaik.
+## Limitations
+- Bones should still be fairly similar to the original if you want to animate it properly. Custom animations are currently not possible AFAIK.
 - Materials should be kept the same. Adding new ones might be possible with manual .json edits, but I suggest waiting for more research.
 
 This should work on most models in the game.

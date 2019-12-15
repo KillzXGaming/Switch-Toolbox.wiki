@@ -1,8 +1,16 @@
 This guide will be a quick and simple import guide. 
+This tutorial can be applied to:
+ - Pokemon
+ - Maps
+ - Custom NPCs/trainers
+ - Custom objects
+This should work on most models in the game.
 
 ## Requirements
 - Switch Toolbox
 - A 3D program that can edit models and export DAE/FBX (blender, 3ds max, maya, noesis, etc)
+
+## Importing
 
 First get a model you want to replace. The models are in .gfbmdl. Most of them are stored in .gfpak archives which can be opened in the tool.
 

@@ -11,6 +11,14 @@ You can right click and export one as .png or .dds to view and edit in an image 
 
 ![](https://i.imgur.com/Bk7nNRl.png)
 
+You can right click the "Textures" folder to batch export or replace.
+
+![](https://i.imgur.com/0uMFu8C.png)
+
+The replace all function will allow the user to batch swap multiple textures that match the texture name.
+
+![](https://i.imgur.com/SYVFDOH.png)
+
 If you want to view all the images quick and easy, right click the file node and select "Preview Archive".
 
 ![](https://i.imgur.com/EYKPJqQ.png)

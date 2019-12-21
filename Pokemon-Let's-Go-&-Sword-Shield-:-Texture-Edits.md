@@ -3,11 +3,11 @@ Textures for Pokemon, levels, trainers, and NPCs are all in .gfpak files. You ca
 ![](https://i.imgur.com/Xapfly8.png)
 
 Open the quick access folder.
-Under "Textures"  is a list of .bntx files. Double click one to open it. This contains the textures.
+Under "Textures"  is a list of textures.
 
 ![](https://i.imgur.com/zDvNX9t.png)
 
-You can right click and export it as .png or .dds to view and edit in an image editor then replace back.
+You can right click and export one as .png or .dds to view and edit in an image editor then replace back.
 
 ![](https://i.imgur.com/Bk7nNRl.png)
 

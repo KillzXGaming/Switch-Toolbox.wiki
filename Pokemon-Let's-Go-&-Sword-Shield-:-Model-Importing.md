@@ -33,7 +33,7 @@ Now right click your gfbmdl and export as a .dae.
 
 ![](https://i.imgur.com/JbeRJaW.png)
 
- The settings you can unckeck textures as they are not needed.
+ The settings you can uncheck textures as they are not needed.
 
 Import to your 3D program. 
 

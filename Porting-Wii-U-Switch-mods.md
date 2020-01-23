@@ -54,7 +54,9 @@ Select DDS and put this in a new folder.
 ![](https://i.imgur.com/WI3LsM3.png)
 
 On your other bfres, right click the texture folder and replace all (from folder). This will swap all textures if the names match.
+
 ![](https://i.imgur.com/bSuPatx.png)
+
 ![](https://i.imgur.com/GedxU3c.png)
 
 Alternatively you can clear the folder, and import instead and select all the textures you want (will allow additional textures if used).
@@ -82,6 +84,20 @@ Then File - New From File - KCL
 ![](https://i.imgur.com/RoX6OQz.png)
 
 Then select your .obj and it will make your file. 
+
+**File - save to save your changes.**
+
+## BFLYT
+
+This does not require to have the opposite platform file you are converting to, however you do need to know the settings.
+
+![](https://i.imgur.com/mCkUHOV.png)
+
+Use Big Endian 
+- true = Wii U
+- false = Switch
+
+You want to edit both the endian and the version to match the platform/game you are using. 
 
 **File - save to save your changes.**
 

@@ -13,7 +13,7 @@ For this guide you want both the Wii U and switch bfres files.
 
 ## Models
 
-Note this tutorial is not suited for things that use custom materials (ie custom maps). Materials will need to be redone manually.
+**Note this tutorial is not suited for things that use custom materials (ie custom maps). Materials will need to be redone manually.**
 
 Open the bfres that has your mod in it.
 
@@ -41,7 +41,7 @@ Now continue to the texture guide for textures.
 
 ![](https://i.imgur.com/gEJ8Pod.png)
 
-*File - save to save your changes.*
+**File - save to save your changes.**
 
 ## Textures
 
@@ -61,7 +61,7 @@ Alternatively you can clear the folder, and import instead and select all the te
 
 ![](https://i.imgur.com/cmP6Hxt.png)
 
-*File - save to save your changes.*
+**File - save to save your changes.**
 
 # BYAML
 
@@ -83,7 +83,7 @@ Then File - New From File - KCL
 
 Then select your .obj and it will make your file. 
 
-*File - save to save your changes.*
+**File - save to save your changes.**
 
 # Q & A
 

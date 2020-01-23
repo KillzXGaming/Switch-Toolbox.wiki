@@ -41,6 +41,8 @@ Now continue to the texture guide for textures.
 
 ![](https://i.imgur.com/gEJ8Pod.png)
 
+*File - save to save your changes.*
+
 ## Textures
 
 Open your mod, right click the textures folder and export all.
@@ -59,6 +61,8 @@ Alternatively you can clear the folder, and import instead and select all the te
 
 ![](https://i.imgur.com/cmP6Hxt.png)
 
+*File - save to save your changes.*
+
 # BYAML
 
 ![](https://i.imgur.com/bSuPatx.png)
@@ -66,6 +70,20 @@ Alternatively you can clear the folder, and import instead and select all the te
 Simply go to Tools - BYAML and select your option.
 - Big Endian = Wii U
 - Little Endian = Switch/3DS
+
+# KCL
+
+Open your kcl mod, and right click then export as a .obj.
+
+![](https://i.imgur.com/6Jkm2Jy.png)
+
+Then File - New From File - KCL
+
+![](https://i.imgur.com/RoX6OQz.png)
+
+Then select your .obj and it will make your file. 
+
+*File - save to save your changes.*
 
 # Q & A
 

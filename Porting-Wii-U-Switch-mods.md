@@ -1,17 +1,17 @@
 This will be a guide to port all currently supported formats. This includes KCL, Byaml, bflyt, bflan, ptcl and bfres. 
 
-## BFRES
+# BFRES
 
 For this format you can port over models, textures, skeletal animations, and material animations. 
 
-# Requirements
+## Requirements
  BFRES files of BOTH the mod and the switch bfres. 
 
 For this guide you want both the Wii U and switch bfres files.
 
 ![](https://i.imgur.com/Ksa575R.png)
 
-# Models
+## Models
 
 Open the bfres that has your mod in it.
 
@@ -39,7 +39,7 @@ Now continue to the texture guide for textures.
 
 ![](https://i.imgur.com/gEJ8Pod.png)
 
-# Textures
+## Textures
 
 Open your mod, right click the textures folder and export all.
 
@@ -57,7 +57,7 @@ Alternatively you can clear the folder, and import instead and select all the te
 
 ![](https://i.imgur.com/cmP6Hxt.png)
 
-## Q & A
+# Q & A
 
 - Will you make a tool to auto convert BFRES?
 

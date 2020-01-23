@@ -60,4 +60,5 @@ Alternatively you can clear the folder, and import instead and select all the te
 ## Q & A
 
 - Will you make a tool to auto convert BFRES?
+
 No plans at this time. Implementing this is difficult due to the many changes made to materials and shaders. Converters would need to be game specific. Things that could bypass this would be text files listing ways to convert parts of data (ie render states and render info, and adding params). This may be looked into further but i cannot promise anything.

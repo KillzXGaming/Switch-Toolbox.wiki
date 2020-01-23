@@ -13,6 +13,8 @@ For this guide you want both the Wii U and switch bfres files.
 
 ## Models
 
+Note this tutorial is not suited for things that use custom materials (ie custom maps). Materials will need to be redone manually.
+
 Open the bfres that has your mod in it.
 
 Right click the model and export it or optionally the model folder and export all for all models.
@@ -50,12 +52,20 @@ Select DDS and put this in a new folder.
 ![](https://i.imgur.com/WI3LsM3.png)
 
 On your other bfres, right click the texture folder and replace all (from folder). This will swap all textures if the names match.
-
+![](https://i.imgur.com/bSuPatx.png)
 ![](https://i.imgur.com/GedxU3c.png)
 
 Alternatively you can clear the folder, and import instead and select all the textures you want (will allow additional textures if used).
 
 ![](https://i.imgur.com/cmP6Hxt.png)
+
+# BYAML
+
+![](https://i.imgur.com/bSuPatx.png)
+
+Simply go to Tools - BYAML and select your option.
+- Big Endian = Wii U
+- Little Endian = Switch/3DS
 
 # Q & A
 

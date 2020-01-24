@@ -17,7 +17,7 @@ For this guide you want both the Wii U and switch bfres files.
 
 Open the bfres that has your mod in it.
 
-Right click the model and export it or optionally the model folder and export all for all models.
+Right click the model and export it as dae or optionally the model folder and export all for all models.
 
 ![](https://i.imgur.com/i6CQ665.png)
 

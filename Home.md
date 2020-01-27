@@ -23,6 +23,7 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 [- Texture Animation Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES:-Custom-Texture-Animations)
 ### KCL (collision)
  - [Collision Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/KCL-Editing)
+ - [Adding/Editing Material Presets](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Adding-or-Editing-KCL-Material-ID-Presets)
 ### Layout (UI)
  - [BFLYT Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing)
 ### BYAML

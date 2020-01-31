@@ -43,4 +43,6 @@ Saving back this dialog will show. Select "Ok".
 
 ![](https://i.imgur.com/7sjVZDG.png)
 
+You can adjust the orientation of the properties panel.
 
+![](https://i.imgur.com/XPb74yh.png)

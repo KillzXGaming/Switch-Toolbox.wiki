@@ -31,3 +31,16 @@ If you are not using DDS, you will get a settings window. These default settings
 Click "Ok" and now you are done.
 
 **Now save with File - Save / Save As or with CTRL + S**
+
+## Tips
+
+This setting can be used to automatically open an image in your default image editor.
+Simply select your formats and "Edit Default Program" if necessary.
+
+![](https://i.imgur.com/dgi48b1.png)
+
+Saving back this dialog will show. Select "Ok".
+
+![](https://i.imgur.com/7sjVZDG.png)
+
+

@@ -50,3 +50,19 @@ Saving back this dialog will show. Select "Ok".
 You can adjust the orientation of the properties panel.
 
 ![](https://i.imgur.com/XPb74yh.png)
+
+## Gamma Correction
+
+Enable gamma correction previewing to fix dark textures often found in Smash Ult.
+
+![](https://i.imgur.com/oQ3m3OC.png)
+
+## Fill Blank Color
+
+Edit - Fill Color can automatically fill in colors.
+
+![](https://camo.githubusercontent.com/2e52be769b92203c7b0762015908582af547cd26/68747470733a2f2f692e696d6775722e636f6d2f735950746c70712e706e67)
+
+They can fill normal maps too!
+
+![](https://i.imgur.com/drWNPPy.png)

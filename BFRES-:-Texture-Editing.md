@@ -20,7 +20,7 @@ Use any image editor and edit your image or you can use another image instead.
 
 Right click your texture and click replace.
 
-![](https://i.imgur.com/8uZr9LJ.png)
+![](https://i.imgur.com/pPSifd7.png)
 
 Select the image you want to replace with.
 

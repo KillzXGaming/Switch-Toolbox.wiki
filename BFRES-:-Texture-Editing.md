@@ -98,4 +98,4 @@ Alpha can be turned off if the map does not show well (transparency can be used 
 
 They can also be viewed in 3D view.
 
-![](https://i.imgur.com/qPTNOzd.png)
+![](https://i.imgur.com/c3VgiPF.png)

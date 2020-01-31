@@ -66,3 +66,16 @@ Edit - Fill Color can automatically fill in colors.
 They can fill normal maps too!
 
 ![](https://i.imgur.com/drWNPPy.png)
+
+
+## Channel Swapping
+
+Channels can be viewed in the channels tab.
+
+![](https://i.imgur.com/8zeXVxu.png)
+
+Channels can be swapped in the properties window. 
+
+![](https://i.imgur.com/GcLYJ66.png)
+
+Here I made the green channel used for alpha/transparency and red for the rest (RGB).

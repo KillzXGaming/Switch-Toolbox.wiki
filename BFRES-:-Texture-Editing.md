@@ -32,7 +32,9 @@ Click "Ok" and now you are done.
 
 **Now save with File - Save / Save As or with CTRL + S**
 
-## Tips
+# Tips
+
+## Default Program Editing
 
 This setting can be used to automatically open an image in your default image editor.
 Simply select your formats and "Edit Default Program" if necessary.
@@ -42,6 +44,8 @@ Simply select your formats and "Edit Default Program" if necessary.
 Saving back this dialog will show. Select "Ok".
 
 ![](https://i.imgur.com/7sjVZDG.png)
+
+## Editor Orientation
 
 You can adjust the orientation of the properties panel.
 

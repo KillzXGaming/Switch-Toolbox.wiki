@@ -1,0 +1,33 @@
+Open your bfres and open the "Textures" folder. 
+
+![](https://i.imgur.com/UsUFVzO.png)
+
+Select one to edit.
+
+For easier viewing, if you have a model open, you can toggle 3D view.
+
+![](https://i.imgur.com/8uZr9LJ.png)
+
+You can export the texture by right clicking and selecting export.
+
+![](https://i.imgur.com/krkcvCD.png)
+
+Then select the format you want. I suggest using .png as it is supported in most image editors.
+
+Use any image editor and edit your image or you can use another image instead.
+
+![](https://i.imgur.com/ObDq1uW.png)
+
+Right click your texture and click replace.
+
+![](https://i.imgur.com/8uZr9LJ.png)
+
+Select the image you want to replace with.
+
+If you are not using DDS, you will get a settings window. These default settings are fine.
+
+![](https://i.imgur.com/E46iWUO.png)
+
+Click "Ok" and now you are done.
+
+**Now save with File - Save / Save As or with CTRL + S**

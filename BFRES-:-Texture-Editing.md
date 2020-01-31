@@ -79,3 +79,23 @@ Channels can be swapped in the properties window.
 ![](https://i.imgur.com/GcLYJ66.png)
 
 Here I made the green channel used for alpha/transparency and red for the rest (RGB).
+
+## Alpha Hide
+
+This is only for preview. The alpha channel can be hidden to see the raw RGB view.
+
+![](https://i.imgur.com/ZClAVBu.png)
+
+## Cube Maps
+
+Cubemaps can be viewed in View - Preview Cubemap.
+
+![](https://i.imgur.com/fDaVLmj.png)
+
+![](https://i.imgur.com/yJU4Iul.png)
+
+Alpha can be turned off if the map does not show well (transparency can be used for other effects like intensity).
+
+They can also be viewed in 3D view.
+
+![](https://i.imgur.com/qPTNOzd.png)

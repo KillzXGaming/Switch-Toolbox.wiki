@@ -20,7 +20,7 @@ https://github.com/KillzXGaming/Switch-Toolbox/releases
  - [Model Importing (Skinned, 3DS Max)](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Model-Importing-(Rigged,-3DS-MAX))
  - Skeleton/Bone Editing
  - [Material Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES:-Material-Editing)
- - Texture Editing
+ - [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFRES-:-Texture-Editing)
  - Skeleton Animation Editing
  - Shader Param Animation Editing
 

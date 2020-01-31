@@ -2,6 +2,10 @@ Welcome to the Switch-Toolbox wiki! Here you can learn how to use this tool and 
 
 NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
+## Releases
+
+https://github.com/KillzXGaming/Switch-Toolbox/releases
+
 ## Table of Contents
 
 ### Mario Kart 8

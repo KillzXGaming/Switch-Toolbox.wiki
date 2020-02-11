@@ -54,7 +54,7 @@ The user has 2 options to go about importing a model.
 
 I suggest trying option 2 first as it's less time to deal with. If you get crash issues you can go back and fix it.
 
-**Note! Some older games require Option 1 due to shader limits (WWHD, NSMBU).**
+**Note! Some older games require Option 1 due to shader limits (WWHD, NSMBU). MK8 drivers also require this!**
 
 ## Option 1
 

@@ -6,6 +6,8 @@ Supported Formats:
 * BCLYT
 * BFLAN
 * BRLAN
+
+Planned
 * BCLAN
 
 Requirements:

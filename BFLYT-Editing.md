@@ -1,6 +1,12 @@
 ![](https://i.imgur.com/w6lzXQf.png)
 
-Currently this editor is quite new, however i have been hard at work trying to make it very stable. Wii U and Switch layouts are supported and should save perfectly fine. Bclyt and brlyt are both planned and will open (but currently saving for those is not supported yet).
+Supported Formats:
+* BFLYT
+* BRLYT
+* BCLYT
+* BFLAN
+* BRLAN
+* BCLAN
 
 Requirements:
  * this tool.

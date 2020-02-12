@@ -29,7 +29,7 @@ https://github.com/KillzXGaming/Switch-Toolbox/releases
  - [Collision Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/KCL-Editing)
  - [Adding/Editing Material Presets](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Adding-or-Editing-KCL-Material-ID-Presets)
 ### Layout (UI)
- - [BFLYT Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing)
+ - [BFLYT/CFLYT/BRLYT  Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing)
 ### BYAML
  - Editing Data
 ### AAMP

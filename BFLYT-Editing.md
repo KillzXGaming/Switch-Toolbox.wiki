@@ -167,17 +167,21 @@ Alternatively you can hide them in editor too either specific panes or as the ga
 
 ## Animations
 
-Hold on tight as editing isn't quite finished yet! But they can be previewed!
+These can be previewed aslong as you open your layout in a sarc/arc/lyarc. 
 
 ![](https://cdn.discordapp.com/attachments/600834462963597365/626924819165872138/47.gif)
-
-These can be previewed aslong as you open your layout in a sarc/arc/lyarc. 
 
 Simply go to the animation hierarchy tab and select one.
 
 ![](https://i.imgur.com/AkPY8ID.png)
 
 Then select the play button on the timeline below.
+
+For editing simply double click an animation file in the list and you can edit them.
+
+![](https://i.imgur.com/EoM4y84.png)
+
+The editor isn't super user friendly atm. You can right click and add new entries. 
 
 Tips:
 * Hold down shift and you can select multiple animations. These will both play at the same time! Very useful if many are combined together or layered!

@@ -99,6 +99,19 @@ Dragging the mouse while left clicking will create a selection box for selecting
 
 ![](https://i.imgur.com/HWlV8p8.png)
 
+## Batch Editing
+
+This is currently wip, but some properties support batch editing.
+Select multiple panes of the same type in the viewer (note the tree view does not support mutli selection yet but will in a future update).
+
+![](https://i.imgur.com/HVkdLls.png)
+
+Then edit in the editor
+
+![](https://i.imgur.com/ygskPPL.png)
+
+Here I edited vertex colors. Currently color properties can be batch edited. I plan to adjust the tool so every property can be batch edited in upcoming updates.
+
 ## New Panes
 
 Right click and in the "Create Panes" menu you can create new panes.
@@ -142,6 +155,11 @@ Textures can also be flipped if necessary
 ![](https://i.imgur.com/lxl7gS5.png)
 
 ## Text Panes
+
+Supported Font Formats
+- BFFNT
+- BCFNT
+- BRFNT
 
 When creating a new one, you must select the font file you want, either by adding one or selecting an existing one if it has one.
 

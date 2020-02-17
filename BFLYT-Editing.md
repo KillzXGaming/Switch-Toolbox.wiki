@@ -171,7 +171,7 @@ These will not display the text unless the file is open in the toolbox.
 
 ![](https://i.imgur.com/30yUJfy.png)
 
-Keep in mind text panes are very wip and rendering is not accurate. The text currently stretches by the pane (which is not right) and is not positioned properly. Colors also don't all display and shadows aren't shown. This will be fixed in a future update.
+Keep in mind text panes are very wip and rendering is not accurate. The text currently stretches by the pane (which is not right) and is not positioned properly. Colors also don't all display and shadows aren't shown. This will be fixed in a future update. Also if you want to move multiple panes you can do so in the viewer itself with mouse click/dragging.
 
 ## Previewing
 

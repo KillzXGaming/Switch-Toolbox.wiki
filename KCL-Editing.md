@@ -25,11 +25,15 @@ Then a window will pop up. The material values will vary depending on the game.
 
 ![](https://i.imgur.com/A2ZgBS2.png)
 
-A list of collision types can be found [here](https://docs.google.com/spreadsheets/d/1CiijrS6P6gqLAfzqKQLpZGd-CeljqzuDFvfLg6ThW3A/edit#gid=1222694488) for mk8/mk8d
-
 Select the game you want to edit, or choose other if it is not there.
 
 ![](https://i.imgur.com/eTGyRWm.png)
+
+When the game is selected, you can check the presets option which will allow you to view collion presets.
+
+![](https://camo.githubusercontent.com/b1e44453496addc82dea66f80df07f2818db320f/68747470733a2f2f692e696d6775722e636f6d2f4b6f6b64704f5a2e706e67)
+
+[**Note if you want to add/edit these, you can do so with this guide**](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Adding-or-Editing-KCL-Material-ID-Presets)
 
 Then click "Apply". Now your collision is imported!
 

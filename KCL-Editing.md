@@ -29,7 +29,7 @@ Select the game you want to edit, or choose other if it is not there.
 
 ![](https://i.imgur.com/eTGyRWm.png)
 
-When the game is selected, you can check the presets option which will allow you to view collion presets.
+When the game is selected, you can check the preset editor option which will allow you to view collision presets.
 
 ![](https://camo.githubusercontent.com/b1e44453496addc82dea66f80df07f2818db320f/68747470733a2f2f692e696d6775722e636f6d2f4b6f6b64704f5a2e706e67)
 

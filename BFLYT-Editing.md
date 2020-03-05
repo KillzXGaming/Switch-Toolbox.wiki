@@ -30,6 +30,23 @@ To start with, what can this do so far?
 * Convert between versions and endianness
 * Preview layouts. Can preview with textures and materials, however texture combiners are not finished so not everything will be perfectly accurate yet.
 
+## Table of Contents
+
+- [Material Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#material-editing)
+- [Color Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#color-editing)
+- [Panel Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#panel-editing)
+- [Panel Selection](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#selecting)
+- [Batch Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#batch-editing)
+- [Creating new panes](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#new-panes)
+- [Picture Panes](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#picture-panes)
+- [Window Panes](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#window-panes)
+- [Text Panes](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#text-panes)
+- [Game Preview](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#previewing)
+- [Animations](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#animations)
+- [Saving](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#saving)
+
+## Tree Hierarchy
+
 To start lets edit properties. Here we have a tree, and a property grid. 
 
 ![](https://i.imgur.com/CgwgG1W.png)

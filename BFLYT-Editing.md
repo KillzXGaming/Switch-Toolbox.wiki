@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/w6lzXQf.png)
 
-Supported Formats:
+## Supported Formats:
 * BFLYT
 * BRLYT
 * BCLYT
@@ -8,11 +8,11 @@ Supported Formats:
 * BRLAN
 * BCLAN
 
-Requirements:
+## Requirements:
  * this tool.
  * A PC with OpenGL. Older versions should work. 
 
-Controls:
+## Controls:
  * **Mouse (Left Click)** to select.
  * **Mouse (Right Click)** to open menus.
  * **Hold Middle Mouse, or hold Shift + Mouse (Left Click)** to pane camera.

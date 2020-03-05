@@ -31,7 +31,7 @@ To start with, what can this do so far?
 * Preview layouts. Can preview with textures and materials, however texture combiners are not finished so not everything will be perfectly accurate yet.
 
 ## Table of Contents
-
+- [Tree Hierarchy](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#tree-hierarchy)
 - [Material Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#material-editing)
 - [Color Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#color-editing)
 - [Panel Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/BFLYT-Editing#panel-editing)

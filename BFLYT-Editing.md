@@ -201,6 +201,10 @@ For editing simply double click an animation file in the list and you can edit t
 
 The editor isn't super user friendly atm. You can right click and add new entries. 
 
+Alternatively you can open a new animation window which will automatically load bflan data referenced to that pane.
+
+![](https://i.imgur.com/a0gB4YK.png)
+
 Tips:
 * Hold down shift and you can select multiple animations. These will both play at the same time! Very useful if many are combined together or layered!
 

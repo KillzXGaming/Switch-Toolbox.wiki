@@ -9,7 +9,7 @@ https://github.com/KillzXGaming/Switch-Toolbox/releases
 ## Table of Contents
 
 ## Editors (For All Formats)
-- [Texture Editing](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Texture-Editing-(All-Supported-Texture-Formats))
+- [Texture Editor](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Texture-Editing-(All-Supported-Texture-Formats))
 
 ### Mario Kart 8
 - [Importing a kart](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Importing-a-Mario-Kart-8-WiiU-and-Deluxe-Custom-Kart)

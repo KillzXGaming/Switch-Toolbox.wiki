@@ -66,6 +66,8 @@ They can fill normal maps too!
 
 ## Channel Swapping
 
+**Note these settings are limited to only certain formats that have these properties!**
+
 Channels can be viewed in the channels tab.
 
 ![](https://i.imgur.com/8zeXVxu.png)

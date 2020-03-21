@@ -27,6 +27,8 @@ If you want to view all the images quick and easy, right click the file node and
 
 This will open up a menu to preview all the images opened automatically. You can right click and export/replace.
 
+[More detailed info on the texture editor.](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Texture-Editing-(All-Supported-Texture-Formats))
+
 Then when it's finished, you can File - Save/Save As. Alternatively you can also CTRL + S or right click it and save.
 
 

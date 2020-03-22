@@ -9,7 +9,7 @@ Check the "Unblock" option
 Then click "Apply" and "OK"
 
 Lastly, you need these 2 required installs
-- [Direct X] (https://www.microsoft.com/en-us/download/details.aspx?id=35)
+- [Direct X](https://www.microsoft.com/en-us/download/details.aspx?id=35)
 
 - [C++ redist](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) 
 

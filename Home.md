@@ -6,6 +6,9 @@ NOTE THIS PAGE IS UNDER CONSTRUCTION AND IS NOT DONE YET!
 
 https://github.com/KillzXGaming/Switch-Toolbox/releases
 
+## Setup
+- [ Using Toolbox](https://github.com/KillzXGaming/Switch-Toolbox/wiki/Using-Toolbox)
+
 ## Table of Contents
 
 ## Editors (For All Formats)

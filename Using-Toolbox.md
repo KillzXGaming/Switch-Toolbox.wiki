@@ -10,6 +10,7 @@ Then click "Apply" and "OK"
 
 Lastly, you need these 2 required installs
 - [Direct X] (https://www.microsoft.com/en-us/download/details.aspx?id=35)
+
 - [C++ redist](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) 
 
 These are required for most texture viewing as it is the main library to decompress/compress these back.

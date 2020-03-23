@@ -55,8 +55,6 @@ Select DDS and put this in a new folder.
 
 On your other bfres, right click the texture folder and replace all (from folder). This will swap all textures if the names match.
 
-![](https://i.imgur.com/bSuPatx.png)
-
 ![](https://i.imgur.com/GedxU3c.png)
 
 Alternatively you can clear the folder, and import instead and select all the textures you want (will allow additional textures if used).

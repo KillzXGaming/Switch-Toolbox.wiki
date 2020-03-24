@@ -107,9 +107,9 @@ namespace FirstPlugin
 
             //Note the bone class will be rewritten soon to be a bit better
             STBone bone = new STBone(skeleton); //Add the skeleton as a paramater
-            bone.position = new float[3] { 5,0,0 };
-            bone.scale = new float[3] { 1, 1, 1 };
-            bone.rotation = new float[4] { 0, 0.5f, 0, 1 };
+            bone.Position = new Vector3(5,0,0);
+            bone.Scale = new Vector3(1, 1, 1);
+            bone.Rotation =new Vector4(0, 0.5f, 0, 1);
             bone.parentIndex = -1;
             bone.RotationType = STBone.BoneRotationType.Euler;
             skeleton.bones.Add(bone);

@@ -35,7 +35,6 @@ Click "Ok" and now you are done.
 This setting can be used to automatically open an image in your default image editor.
 Simply select your formats and "Edit Default Program" if necessary.
 
-![](https://i.imgur.com/dgi48b1.png)
 
 Saving back this dialog will show. Select "Ok".
 

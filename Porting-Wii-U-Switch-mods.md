@@ -6,7 +6,7 @@ For this format you can port over models, textures, skeletal animations, and mat
 
 ## Auto Conversion (Option 1)
 
-For **Breath Of The Wild only atm**, you can automatically convert bfres [with this tool](https://github.com/KillzXGaming/BfresPlatformConverter/releases/).
+For **Breath Of The Wild only atm**, you can automatically convert Wii U to Switch bfres [with this tool](https://github.com/KillzXGaming/BfresPlatformConverter/releases/).
 
 ## Manual Conversion (Option 2)
 

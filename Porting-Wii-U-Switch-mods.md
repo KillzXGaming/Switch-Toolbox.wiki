@@ -99,9 +99,3 @@ Use Big Endian
 You want to edit both the endian and the version to match the platform/game you are using. 
 
 **File - save to save your changes.**
-
-# Q & A
-
-- Will you make a tool to auto convert BFRES?
-
-No plans at this time. Implementing this is difficult due to the many changes made to materials and shaders. Converters would need to be game specific. Things that could bypass this would be text files listing ways to convert parts of data (ie render states and render info, and adding params). This may be looked into further but i cannot promise anything.

@@ -2,7 +2,13 @@ This will be a guide to port all currently supported formats. This includes KCL,
 
 # BFRES
 
+## Auto Conversion (Option 1)
+
+For **Breath Of The Wild only atm**, you can automatically convert bfres [with this tool](https://github.com/KillzXGaming/BfresPlatformConverter/releases/).
+
 For this format you can port over models, textures, skeletal animations, and material animations. 
+
+## Manual Conversion (Option 2)
 
 ## Requirements
  BFRES files of BOTH the mod and the switch bfres. 

@@ -73,15 +73,10 @@ Simply go to Tools - BYAML and select your option.
 
 # KCL
 
-Open your kcl mod, and right click then export as a .obj.
+Open your kcl mod, and right click it. 
+Click the Big Endian mode. If it's checked, it's for Wii U, else disable it for Switch.
 
-![](https://i.imgur.com/6Jkm2Jy.png)
-
-Then File - New From File - KCL
-
-![](https://i.imgur.com/RoX6OQz.png)
-
-Then select your .obj and it will make your file. 
+![](https://i.imgur.com/xRgycio.png)
 
 **File - save to save your changes.**
 
